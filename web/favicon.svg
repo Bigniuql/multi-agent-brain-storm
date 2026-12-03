@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BrainStorm">
+  <rect width="64" height="64" rx="16" fill="#5b3df0" />
+  <rect x="15" y="34" width="8" height="14" rx="2.2" fill="#ffffff" fill-opacity="0.94" />
+  <rect x="28" y="19" width="8" height="29" rx="2.2" fill="#ffffff" fill-opacity="0.94" />
+  <rect x="41" y="27" width="8" height="21" rx="2.2" fill="#ffffff" fill-opacity="0.94" />
+</svg>

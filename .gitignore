@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# 密钥：只提交 .env.example，其它 .env 及其副本一律不入库
+.env
+.env.*
+!.env.example
+
+# 会话历史（SQLite 及其 WAL / journal 文件）
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# 本机配置：成员和 provider（含自己的服务地址），仓库里只放 *.example
+config/brain-storm.yaml
+# 从界面保存配置时生成的备份和临时文件（内容等同于配置本身）
+config/*.bak
+config/*.tmp
+
+# 本机说明：只对自己的环境有意义的笔记
+*.local.md
+
+# 锁文件里记的是本机包镜像的下载地址；克隆后 uv sync 会重新生成
+uv.lock
+
+# 系统、编辑器、本机工具
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
+*.log
